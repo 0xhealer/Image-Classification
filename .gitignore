@@ -1,0 +1,28 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Trained models and outputs
+*.h5
+*.keras
+saved_model/
+logs/
+
+# Editors and OS
+.idea/
+*.swp
+.DS_Store
+Thumbs.db
+desktop.ini
