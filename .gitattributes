@@ -1,4 +1,4 @@
-* text=auto
+* text=auto eol=lf
 
 *.py   text eol=lf
 *.yml  text eol=lf
@@ -14,4 +14,4 @@
 *.keras binary
 
 # Keep LICENSE byte-for-byte (CRLF) so the year workflow diff stays clean
-LICENSE -text
+LICENSE -text !eol
